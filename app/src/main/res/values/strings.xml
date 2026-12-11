@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NotifRelay</string>
+    <string name="listener_service_name">NotifRelay Listener</string>
+</resources>

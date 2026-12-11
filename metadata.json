@@ -1,0 +1,6 @@
+{
+  "name": "NotifRelay",
+  "description": "Capture, store, and efficiently forward Android notifications in the background to webhooks, Telegram, or email with a live dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
